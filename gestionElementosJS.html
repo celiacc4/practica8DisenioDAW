@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de elementos JS - Pokémon de agua</title>
+    <link rel="stylesheet" href="gestionElementosJS.css">
+</head>
+<body>
+    <a href="index.html" class="btn-volver">← Volver al inicio</a>
+
+    <header>
+        <h1>Pokémon de agua</h1>
+        <p>Gestión de elementos con JavaScript</p>
+    </header>
+
+    <main>
+        <form id="formulario">
+            <label for="selector-color">Selecciona un color:</label>
+            <input type="color" id="selector-color" value="#1e90ff">
+            <button type="button" id="btn-cambiar-color">Cambiar color de fondo</button>
+            <button type="button" id="btn-anadir">Añadir más elementos</button>
+            <button type="button" id="btn-reset">Resetear</button>
+        </form>
+
+        <section id="estadisticas" aria-live="polite">
+            <span>Pokémon en pantalla: <strong id="stat-total">0</strong></span>
+            <span>Shiny en pantalla: <strong id="stat-shiny">0</strong></span>
+            <span>Probabilidad de shiny al generar: <strong id="stat-probabilidad"></strong></span>
+        </section>
+
+        <section id="contenedor" aria-label="Lista de Pokémon"></section>
+    </main>
+
+    <button type="button" id="btn-info" class="btn-info" aria-expanded="false" aria-controls="burbuja-info" aria-label="Ver diferencias con la versión jQuery">i</button>
+
+    <div id="burbuja-info" class="burbuja" role="note">
+        <h2>Versión JavaScript</h2>
+        <ul>
+            <li>Busca elementos con <code>document.getElementById</code>.</li>
+            <li>Los eventos se añaden con <code>addEventListener</code>.</li>
+            <li>Crea las tarjetas con <code>createElement</code> y <code>appendChild</code>.</li>
+            <li>Cambia estilos con <code>style</code> o <code>setProperty</code>.</li>
+            <li>Gestiona las clases con <code>classList</code>.</li>
+        </ul>
+    </div>
+
+    <script src="gestionElementosJS.js"></script>
+</body>
+</html>

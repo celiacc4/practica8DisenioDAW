@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Benchmark jQuery</title>
+    <link rel="stylesheet" href="humanBenchmarkJQ.css">
+</head>
+<body>
+    <header class="cabecera">
+        <a href="index.html" class="btn-volver">← Volver al inicio</a>
+        <h1>Human Benchmark</h1>
+        <p>Mide tu tiempo de reacción</p>
+    </header>
+
+    <main>
+        <button id="area" type="button" class="area" data-estado="inicial">
+            <span id="mensaje" class="mensaje">Pulsa para empezar</span>
+            <span id="detalle" class="detalle">Cuando la pantalla se ponga roja, pulsa lo más rápido que puedas.</span>
+        </button>
+    </main>
+
+    <button type="button" id="btn-info" class="btn-info" aria-expanded="false" aria-controls="burbuja-info" aria-label="Ver diferencias con la versión JavaScript">i</button>
+
+    <div id="burbuja-info" class="burbuja" role="note">
+        <h2>Versión jQuery</h2>
+        <ul>
+            <li>Busca elementos con <code>$("#id")</code> y cambia su texto con <code>.text()</code>.</li>
+            <li>Cambia el estado con <code>.attr("data-estado")</code>.</li>
+            <li>Escucha el clic con <code>.on("click")</code>.</li>
+            <li>Muestra u oculta la burbuja con <code>.toggleClass()</code>.</li>
+            <li>Necesita cargar jQuery y esperar al DOM con <code>$(function () { ... })</code>.</li>
+        </ul>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="humanBenchmarkJQ.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de elementos JQ - Pokémon de agua</title>
+    <link rel="stylesheet" href="gestionElementosJQ.css">
+</head>
+<body>
+    <a href="index.html" class="btn-volver">← Volver al inicio</a>
+
+    <header>
+        <h1>Pokémon de agua</h1>
+        <p>Gestión de elementos con jQuery</p>
+    </header>
+
+    <main>
+        <form id="formulario">
+            <label for="selector-color">Selecciona un color:</label>
+            <input type="color" id="selector-color" value="#1e90ff">
+            <button type="button" id="btn-cambiar-color">Cambiar color de fondo</button>
+            <button type="button" id="btn-anadir">Añadir más elementos</button>
+            <button type="button" id="btn-reset">Resetear</button>
+        </form>
+
+        <section id="estadisticas" aria-live="polite">
+            <span>Pokémon en pantalla: <strong id="stat-total">0</strong></span>
+            <span>Shiny en pantalla: <strong id="stat-shiny">0</strong></span>
+            <span>Probabilidad de shiny al generar: <strong id="stat-probabilidad"></strong></span>
+        </section>
+
+        <section id="contenedor" aria-label="Lista de Pokémon"></section>
+    </main>
+
+    <button type="button" id="btn-info" class="btn-info" aria-expanded="false" aria-controls="burbuja-info" aria-label="Ver diferencias con la versión JavaScript">i</button>
+
+    <div id="burbuja-info" class="burbuja" role="note">
+        <h2>Versión jQuery</h2>
+        <ul>
+            <li>Busca elementos con <code>$("#id")</code> y <code>.find()</code>.</li>
+            <li>Los eventos se añaden con <code>.on("click")</code>.</li>
+            <li>Crea las tarjetas con <code>$("&lt;article&gt;")</code> y <code>.append()</code>.</li>
+            <li>Cambia estilos con <code>.css()</code> y clases con <code>.toggleClass()</code>.</li>
+            <li>Necesita cargar jQuery y esperar al DOM con <code>$(function () { ... })</code>.</li>
+        </ul>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="gestionElementosJQ.js"></script>
+</body>
+</html>
